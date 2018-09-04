@@ -1,15 +1,26 @@
 Welcome to the MoePicture wiki!
 
-欢迎来到 MoePicture wiki，唔这里将对程序的整个架构做一个梳理。
+欢迎来到 MoePicture wiki，唔，这里将对整个项目各个涉及的部分做一个梳理。
 
-## 概览
+> 请注意，本文是一次性的，这意味着可能文章已经很久没有更新，不过不用担心，本文的初衷便是起指导性作用，只要各个部分的功能没有产生变化，那么本文的内容也就没有过时。
 
-这里将对应用本身的起因，架构，实现细节做一个概述性质的描述。
+## 模块概览
 
-## 补充
+类别|作用|链接
+--|--|--
+源代码|项目原始实现，可用供参考修改|https://github.com/jskyzero/MoePicture
+网站|各种说明存在的地方|https://jskyzero.github.io/MoePicture/
+维基|简要说明项目食用方法|https://github.com/jskyzero/MoePicture/wiki
+计划|每次更新部分的计划|https://github.com/jskyzero/MoePicture/projects
+发布|版本迭代发布|https://github.com/jskyzero/MoePicture/releases
+商店|Win10商店应用链接|https://www.microsoft.com/store/apps/9N7QLFKL7ZRH
 
-这里将补充说明一些问题，比如本应用的立场啊等等。
+## 我有新的需求应该怎么办
+
+1. 最简单的做法，可能也是最多大众会采取的做法——写在商店的评论里面。
+2. 对于能看到这里的dalao们，可以去ISSUE里面写出来。
+3. 也可以给我发邮件，联系方式很多地方都有。
 
 ## 后记
 
-简单的概括一下。
+总之，希望可以帮到看到这里的人。
